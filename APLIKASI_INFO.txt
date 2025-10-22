@@ -1,0 +1,59 @@
+SIMS PPOB - Adrianus Toanubun
+=================================
+
+Aplikasi PPOB (Payment Point Online Bank) lengkap dengan fitur:
+
+FITUR YANG TERSEDIA:
+1. ✅ Registrasi - Halaman pendaftaran user baru dengan validasi
+2. ✅ Login - Autentikasi menggunakan email dan password
+3. ✅ Lihat Profile - Melihat informasi profil pengguna
+4. ✅ Update Profile Data - Edit nama depan dan nama belakang
+5. ✅ Update Profile Picture - Upload foto profil (max 100KB, JPG/PNG)
+6. ✅ Top Up - Isi saldo dengan nominal custom atau preset
+7. ✅ Pembayaran - Bayar layanan PPOB (listrik, pulsa, dll)
+8. ✅ Riwayat Transaksi - Lihat history transaksi dengan pagination
+
+TEKNOLOGI YANG DIGUNAKAN:
+- React 18
+- TypeScript
+- Redux Toolkit (state management)
+- React Router DOM (routing)
+- Axios (HTTP client)
+- Tailwind CSS (styling)
+- Lucide React (icons)
+- Vite (build tool)
+
+API INTEGRATION:
+- Base URL: https://take-home-test-api.nutech-integrasi.com
+- Semua endpoint dari Swagger API telah diintegrasikan
+- JWT authentication dengan Bearer token
+- Auto-refresh balance setelah transaksi
+
+STRUKTUR APLIKASI:
+/src
+  /api - Axios configuration dan service functions
+  /store - Redux store dan slices
+  /components - Reusable components
+  /pages - Page components untuk setiap route
+
+CARA MENGGUNAKAN:
+1. Register akun baru di halaman /register
+2. Login dengan email dan password
+3. Navigasi melalui menu: Home, Top Up, Transaction, Akun
+4. Top up saldo untuk melakukan pembayaran
+5. Pilih layanan di Dashboard untuk membayar
+6. Lihat riwayat transaksi di menu Transaction
+7. Edit profil di menu Akun
+
+KEAMANAN:
+- Token disimpan di localStorage
+- Protected routes dengan authentication check
+- Auto redirect ke login jika belum authenticated
+- Logout akan clear token dan redirect ke login
+
+DESAIN:
+- Clean dan modern UI
+- Responsive layout
+- Smooth transitions dan hover effects
+- Modal confirmations untuk transaksi
+- Success/error notifications
